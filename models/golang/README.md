@@ -66,3 +66,16 @@ string: "" (empty string)
 bool: false
 Pointers, slices, maps, channels, functions, and interfaces: nil
 ```
+
+## Adding or updating a GBFS version
+
+The generated models are committed. The tests read the root schema folders (`../../vX.Y/`) and fixtures (`../../testFixtures/vX.Y/`). See [RELEASING.md](../../RELEASING.md) for the full release process.
+
+To add a version (`X.Y` or `X.Y-RCn`), or to pick up a schema fix:
+
+- From the repository root, run `./scripts/generate_go_models.sh X.Y` to (re)generate `models/golang/vX.Y/`.
+- For a new version, add a test in `tests` and add the version to the Versions section above.
+
+To remove a version, delete `vX.Y/` and its test.
+
+After merging, create a `models/golang/vA.B.C` tag if a new Go module version is needed.

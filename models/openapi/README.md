@@ -26,3 +26,9 @@ If needed, this can be overriden for a specific path.
 ## Versions
 - v2.3
 - v3.0
+
+## Adding or updating a GBFS version
+
+The specifications are written by hand and do not read the root schema folders, so they can be updated independently of other releases. See [RELEASING.md](../../RELEASING.md) for the full release process.
+
+To add a version, add `vX.Y/openapi.yaml` and add the version to the Versions section above.

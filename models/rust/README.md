@@ -87,5 +87,16 @@ async fn main() -> Result<(), Error> {
 
 ```
 
+## Adding or updating a GBFS version
+
+The types are written by hand and do not read the root schema folders, so this binding can be updated independently of other releases. See [RELEASING.md](../../RELEASING.md) for the full release process.
+
+To add a version:
+
+- Add `src/<X.Y>/` and register it in `src/lib.rs`.
+- Add the version to the Versions section above.
+
+For any change, bump `version` in `Cargo.toml`. Merging to `master` publishes to crates.io.
+
 ## Contributions
 We extend our gratitude to [Fluctuo](https://fluctuo.com) for generously providing us with this repository. Their support and contribution have been instrumental in advancing our project and fostering collaboration within the community. Thank you, Fluctuo, for your dedication to open source and for empowering developers worldwide.

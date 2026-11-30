@@ -110,6 +110,21 @@ whose keys are vehicle type ids. The generated classes for these properties are 
 `GBFSVehicleTypeCapacity` respectively. To mapped key-value pairs can be accessed via the property `additionalProperties`
 of these generated classes.
 
+## Adding or updating a GBFS version
+
+The model is generated from the root schema folders (`../../vX.Y/`) at build time. See [RELEASING.md](../../RELEASING.md) for the full release process.
+
+To add a version (`X.Y` or `X.Y-RCn`), in `gbfs-java-model`:
+
+- `bin/schema-to-subfolders.sh`: add the version to `versions`.
+- `pom.xml`: add a `generate-vX.Y-sources` execution (`sourceDirectory` `resources/vX.Y`, `targetPackage` `org.mobilitydata.gbfs.vX_Y`).
+- `src/main/java/module-info.java`: export every new `org.mobilitydata.gbfs.vX_Y.<file>` package (`ModuleDescriptorTest` fails otherwise).
+- Add tests and test resources under `src/test`. The tests use their own copies in `src/test/resources`, not `testFixtures/`.
+
+To remove a version, revert the steps above.
+
+For any change, including a schema fix that only touches the root folders, bump `version` in `gbfs-java-model/pom.xml`. Merging to `master` publishes to Maven Central.
+
 ## Maven central
 This project is available in the central maven repository.
 See https://search.maven.org/search?q=g:org.mobilitydata
