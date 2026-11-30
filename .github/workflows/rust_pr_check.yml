@@ -5,6 +5,7 @@ on:
           - master
       paths:
         - "models/rust/**"
+        - "!models/rust/**/*.md"
 
 jobs:
   tests:
