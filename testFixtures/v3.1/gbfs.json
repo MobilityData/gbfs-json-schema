@@ -1,0 +1,45 @@
+{
+    "last_updated": "2019-07-04T13:33:03.969Z",
+    "ttl": 60,
+    "version": "3.1",
+    "data": {
+        "feeds": [
+            {
+                "name": "system_information",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/system-information"
+            },
+            {
+                "name": "vehicle_status",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/vehicle-status"
+            },
+            {
+                "name": "vehicle_types",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/vehicle-types"
+            },
+            {
+                "name": "system_pricing_plans",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/system-pricing-plans"
+            },
+            {
+                "name": "station_information",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/station-information"
+            },
+            {
+                "name": "station_status",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/station-status"
+            },
+            {
+                "name": "geofencing_zones",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/geofencing-zones"
+            },
+            {
+                "name": "vehicle_availability",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/vehicle-availability"
+            },
+            {
+                "name": "gbfs_versions",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.1/versions"
+            }
+        ]
+    }
+}
