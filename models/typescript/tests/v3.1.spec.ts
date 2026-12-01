@@ -1,4 +1,5 @@
-import { createCheckers } from "ts-interface-checker";
+import { createCheckers, TIface } from "ts-interface-checker";
+import type { v31 } from "../index";
 
 // checker model
 import GbfsVersionsTI from '../v3.1/test-type-checkers/gbfs_versions-ti';
@@ -50,78 +51,101 @@ import vehicleTypesJson from '../../../testFixtures/v3.1/vehicle_types.json';
 describe('GBFS Validator v3.1', () => {
     it('should check if gbfs_versions is valid', () => {
         expect(() => {
-            GbfsVersions.check(gbfsVersionsJson);
+            GbfsVersions.strictCheck(gbfsVersionsJson);
         }).not.toThrow();
     });
 
     it('should check if gbfs is valid', () => {
         expect(() => {
-            Gbfs.check(gbfsJson);
+            Gbfs.strictCheck(gbfsJson);
         }).not.toThrow();
     });
 
     it('should check if geofencing_zones is valid', () => {
         expect(() => {
-            GeofencingZones.check(geofencingZonesJson);
+            GeofencingZones.strictCheck(geofencingZonesJson);
         }).not.toThrow();
     });
 
     it('should check if manifest is valid', () => {
         expect(() => {
-            Manifest.check(manifestJson);
+            Manifest.strictCheck(manifestJson);
         }).not.toThrow();
     });
 
     it('should check if station_information is valid', () => {
         expect(() => {
-            StationInformation.check(stationInformationJson);
+            StationInformation.strictCheck(stationInformationJson);
         }).not.toThrow();
     });
 
     it('should check if station_status is valid', () => {
         expect(() => {
-            StationStatus.check(stationStatusJson);
+            StationStatus.strictCheck(stationStatusJson);
         }).not.toThrow();
     });
 
     it('should check if system_alerts is valid', () => {
         expect(() => {
-            SystemAlerts.check(systemAlertsJson);
+            SystemAlerts.strictCheck(systemAlertsJson);
         }).not.toThrow();
      });
 
     it('should check if system_information is valid', () => {
         expect(() => {
-            SystemInformation.check(systemInformationJson);
+            SystemInformation.strictCheck(systemInformationJson);
         }).not.toThrow();
     });
 
     it('should check if system_pricing_plans is valid', () => { 
         expect(() => {
-            SystemPricingPlans.check(systemPricingPlansJson);
+            SystemPricingPlans.strictCheck(systemPricingPlansJson);
         }).not.toThrow();
     });
 
     it('should check if system_regions is valid', () => { 
         expect(() => {
-            SystemRegions.check(systemRegionsJson);
+            SystemRegions.strictCheck(systemRegionsJson);
         }).not.toThrow();
     });
     it('should check if vehicle_availability is valid', () => {
         expect(() => {
-            VehicleAvailability.check(vehicleAvailabilityJson);
+            VehicleAvailability.strictCheck(vehicleAvailabilityJson);
         }).not.toThrow();
     });
 
     it('should check if vehicle_status is valid', () => {
         expect(() => {
-            VehicleStatus.check(vehicleStatusJson);
+            VehicleStatus.strictCheck(vehicleStatusJson);
         }).not.toThrow();
     });
 
     it('should check if vehicle_types is valid', () => {
         expect(() => {
-            VehicleTypes.check(vehicleTypesJson);
+            VehicleTypes.strictCheck(vehicleTypesJson);
         }).not.toThrow();
+    });
+    // Fields that were in v3.1-RC3 and removed in the final v3.1 must not be in the types.
+    // The generated interfaces accept unknown keys, so this checks the declared properties.
+    describe('fields removed since v3.1-RC3', () => {
+        const propNames = (iface: any): string[] => (iface as TIface).props.map((p) => p.name);
+
+        it.each([
+            ['vehicle_types VehicleType', VehicleTypesTI.VehicleType, ['min_age']],
+            ['station_information Station', StationsInformationTI.Station, ['city']],
+            ['system_pricing_plans Plan', SystemPricingPlansTI.Plan, ['fare_capping', 'reservation_price_per_min', 'reservation_price_flat_rate']],
+            ['manifest Dataset', ManifestTI.Dataset, ['area', 'country_code']],
+        ])('%s does not declare removed fields', (_name, iface, removed) => {
+            expect(propNames(iface).filter((name) => (removed as string[]).includes(name))).toEqual([]);
+        });
+    });
+
+    it('should expose v3.1 from the root index as v31', () => {
+        // Fails to compile if the alias is missing, or resolves to `any` (for example a wrong path)
+        type IsAny<T> = 0 extends 1 & T ? true : false;
+        const aliasIsTyped: IsAny<v31.Gbfs> extends true ? never : true = true;
+        const gbfs: v31.Gbfs = gbfsJson as unknown as v31.Gbfs;
+        expect(aliasIsTyped).toBe(true);
+        expect(gbfs.version).toBe('3.1');
     });
 });
