@@ -20,9 +20,17 @@ import tools.jackson.databind.ObjectMapper;
 
 import java.io.IOException;
 import java.io.InputStream;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.IdentityHashMap;
+import java.util.List;
+import java.util.Set;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
+import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
@@ -62,6 +70,52 @@ class RoundTripTest {
             }
             JsonNode written = MAPPER.valueToTree(model);
             assertTrue(JsonEquivalence.equivalent(original, written), path + "\nexpected: " + original + "\nwas: " + written);
+        }
+    }
+    /**
+     * Every field in the test resources must map to a model property. A field the model does not declare (a typo, or
+     * one removed from the spec) lands in {@code additionalProperties} and the round trip above still passes.
+     */
+    @Test
+    void v31FeedsHaveNoUnmodeledFields() throws Exception {
+        for (Map.Entry<String, Class<?>> feed : FEEDS.entrySet()) {
+            String path = "v3_1/" + feed.getKey() + ".json";
+            Object model;
+            try (InputStream in = getClass().getClassLoader().getResourceAsStream(path)) {
+                model = MAPPER.readValue(in, feed.getValue());
+            }
+            List<String> unmodeled = new ArrayList<>();
+            collectAdditionalProperties(model, "", unmodeled, Collections.newSetFromMap(new IdentityHashMap<>()));
+            assertThat(unmodeled).as(path).isEmpty();
+        }
+    }
+
+    private static void collectAdditionalProperties(Object value, String path, List<String> out, Set<Object> seen) throws Exception {
+        if (value == null || !seen.add(value)) {
+            return;
+        }
+        if (value instanceof Collection<?> items) {
+            int i = 0;
+            for (Object item : items) {
+                collectAdditionalProperties(item, path + "[" + i++ + "]", out, seen);
+            }
+            return;
+        }
+        if (!value.getClass().getPackageName().startsWith("org.mobilitydata.gbfs")) {
+            return;
+        }
+        for (Method getter : value.getClass().getMethods()) {
+            if (getter.getParameterCount() != 0 || !getter.getName().startsWith("get") || getter.getName().equals("getClass")) {
+                continue;
+            }
+            Object property = getter.invoke(value);
+            if (getter.getName().equals("getAdditionalProperties")) {
+                if (property instanceof Map<?, ?> extra && !extra.isEmpty()) {
+                    out.add(path + extra.keySet());
+                }
+            } else {
+                collectAdditionalProperties(property, path + "." + getter.getName().substring(3), out, seen);
+            }
         }
     }
 }

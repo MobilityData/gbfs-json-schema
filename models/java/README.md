@@ -17,8 +17,9 @@ Upgrading from 2.x? The `org.mobilitydata.gbfs.v3_1_RC3.*` packages are replaced
 Fields that were in v3.1-RC3 but not in the final v3.1 are removed: `min_age`, `city`, `fare_capping`,
 `reservation_price_per_min`, `reservation_price_flat_rate`, and the manifest `area` and `country_code`.
 In `vehicle_availability`, `vehicle_equipment` is now a `List<VehicleEquipment>` enum instead of `List<String>`, so an
-unknown value fails to parse unless `READ_UNKNOWN_ENUM_VALUES_AS_NULL` is enabled. `GBFSVehicle` also keeps unknown
-fields in `additionalProperties` instead of rejecting them.
+unknown value fails to parse unless `tools.jackson.databind.cfg.EnumFeature.READ_UNKNOWN_ENUM_VALUES_AS_NULL` is
+enabled, in which case it becomes a `null` entry in the list. The `vehicle_availability` classes (`GBFSVehicleAvailability`,
+`GBFSData`, `GBFSVehicle`, `GBFSAvailability`) also keep unknown fields in `additionalProperties` instead of rejecting them.
 
 In order to avoid naming conflicts in generated classes, each feed gets its own package, and all
 classes are prefixed with "GBFS".
