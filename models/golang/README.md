@@ -14,6 +14,8 @@ go get github.com/MobilityData/gbfs-json-schema/models/golang
 ## Versions
 Currently only versions 3.0, 3.1-RC3 and 3.1 of GBFS are supported
 
+Moving from v3.1-RC3 to v3.1? Import `models/golang/v3.1/...` instead of `models/golang/v3.1-RC3/...`. Fields that were in v3.1-RC3 but not in the final v3.1 are removed: `min_age`, `city`, `fare_capping`, `reservation_price_per_min`, `reservation_price_flat_rate`, and the manifest `area` and `country_code`. In `vehicle_availability`, `vehicle_equipment` is now `[]VehicleEquipment` instead of `[]string`.
+
 ## Example Code
 Using the pre-build unmarshaller
 ```go

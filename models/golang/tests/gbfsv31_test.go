@@ -4,6 +4,8 @@ import (
 	"encoding/json"
 	"fmt"
 	"os"
+	"reflect"
+	"strings"
 	"testing"
 
 	gbfs "github.com/MobilityData/gbfs-json-schema/models/golang/v3.1/gbfs"
@@ -192,4 +194,31 @@ func TestVehicleAvailabilityV31(t *testing.T) {
 		return
 	}
 	ValidateSchemaToUnmarshalV31(t, schemaLoader, gbfsData)
+}
+
+// Fields that were in v3.1-RC3 and removed in the final v3.1 must not be in the structs.
+// Unmarshal ignores unknown fields, so the fixture tests above cannot catch a leftover field.
+func TestRemovedFieldsSinceV31RC3(t *testing.T) {
+	cases := []struct {
+		name    string
+		value   interface{}
+		removed []string
+	}{
+		{"vehicle_types.VehicleType", vehicletypes.VehicleType{}, []string{"min_age"}},
+		{"station_information.Station", stationinformation.Station{}, []string{"city"}},
+		{"system_pricing_plans.Plan", systempricingplans.Plan{}, []string{"fare_capping", "reservation_price_per_min", "reservation_price_flat_rate"}},
+		{"manifest.Dataset", manifest.Dataset{}, []string{"area", "country_code"}},
+	}
+	for _, c := range cases {
+		declared := map[string]bool{}
+		structType := reflect.TypeOf(c.value)
+		for i := 0; i < structType.NumField(); i++ {
+			declared[strings.Split(structType.Field(i).Tag.Get("json"), ",")[0]] = true
+		}
+		for _, field := range c.removed {
+			if declared[field] {
+				t.Errorf("%s still declares %q, removed in v3.1", c.name, field)
+			}
+		}
+	}
 }
