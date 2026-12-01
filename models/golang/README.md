@@ -12,7 +12,7 @@ go get github.com/MobilityData/gbfs-json-schema/models/golang
 ```
 
 ## Versions
-Currently only version 3.0 and 3.1-RC3 of GBFS is supported
+Currently only versions 3.0, 3.1-RC3 and 3.1 of GBFS are supported
 
 ## Example Code
 Using the pre-build unmarshaller
