@@ -72,7 +72,7 @@
             "end": "2020-07-05T00:01:00Z",
             "rules": [
               {
-                "vehicle_type_id": [
+                "vehicle_type_ids": [
                   "moped1",
                   "car1"
                 ],

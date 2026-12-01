@@ -54,7 +54,7 @@
           "icon_last_modified": "2021-06-15"
         },
         "default_pricing_plan_id": "cargo_plan_1",
-        "pricing_plans_ids": [
+        "pricing_plan_ids": [
           "cargo_plan_1",
           "cargo_plan_2",
           "cargo_plan_3"
@@ -89,7 +89,7 @@
         "rider_capacity": 5,
         "cargo_volume_capacity": 200,
         "propulsion_type": "combustion_diesel",
-        "eco_label": [
+        "eco_labels": [
           {
             "country_code": "FR",
             "eco_sticker": "critair_1"
