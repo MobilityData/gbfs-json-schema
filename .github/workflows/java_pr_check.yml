@@ -5,6 +5,7 @@ on:
         - master
     paths:
         - "models/java/**"
+        - "!models/java/**/*.md"
     
 jobs:
     check-versions:

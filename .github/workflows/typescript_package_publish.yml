@@ -8,6 +8,7 @@ on:
         - master
       paths:
         - "models/typescript/**"
+        - "!models/typescript/**/*.md"
 
 # Npm authentication via OpenID Connect (OIDC)
 # https://docs.npmjs.com/trusted-publishers

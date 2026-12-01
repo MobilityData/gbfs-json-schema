@@ -40,3 +40,21 @@ fetch(url).then((systemInformationResponse) => {
     })
 })
 ```
+
+## Adding or updating a GBFS version
+
+The types are generated from the root schema folders (`../../vX.Y/`) by `scripts/generate_typescript_models.sh`, run by `prepare`. See [RELEASING.md](../../RELEASING.md) for the full release process.
+
+To add a version (`X.Y` or `X.Y-RCn`):
+
+- `scripts/generate_typescript_models.sh`: add the version to `gbfs_versions`.
+- `package.json`: add `vX.Y` to `files`.
+- `.gitignore`: add `vX.Y/*` and `!vX.Y/index.d.ts`.
+- `.npmignore`: add `!vX.Y/*` and `!vX.Y/index.d.ts`.
+- Add `vX.Y/index.d.ts` (re-exports the generated files) and export it from the root `index.d.ts`.
+- Add `tests/vX.Y.spec.ts` (reads `testFixtures/vX.Y/`).
+- Add the version to the Versions section above.
+
+To remove a version, revert the steps above.
+
+For any change, including a schema fix that only touches the root folders, bump `version` in `package.json`. Merging to `master` publishes to npm.

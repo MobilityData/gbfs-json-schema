@@ -18,3 +18,6 @@ frustration later on.
 ### Code reviews
 All submissions, including submissions by project members, require review. We
 use Github pull requests for this purpose.
+
+### Releasing
+Maintainers: see [RELEASING.md](RELEASING.md).

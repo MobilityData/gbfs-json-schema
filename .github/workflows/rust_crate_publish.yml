@@ -6,6 +6,7 @@ on:
         - master
       paths:
         - "models/rust/**"
+        - "!models/rust/**/*.md"
 jobs:
     build-publish:
         name: build-publish-job
