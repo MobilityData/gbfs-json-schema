@@ -8,6 +8,27 @@ on:
         - "!models/java/**/*.md"
     
 jobs:
+    test:
+        name: test
+        runs-on: ubuntu-latest
+        defaults:
+            run:
+                working-directory: ./models/java
+
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v7.0.1
+
+            - name: Set up JDK
+              uses: actions/setup-java@v4
+              with:
+                java-version: '17.0.11'
+                distribution: 'temurin'
+                cache: maven
+
+            - name: Build and test
+              run: mvn -B verify -pl gbfs-java-model -am
+
     check-versions:
         name: check-version-job
         runs-on: ubuntu-latest
