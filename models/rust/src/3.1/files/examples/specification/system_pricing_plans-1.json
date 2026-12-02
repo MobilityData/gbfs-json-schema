@@ -1,0 +1,40 @@
+{
+    "last_updated": "2023-07-17T13:34:13+02:00",
+    "ttl": 300,
+    "version": "3.1",
+    "data": {
+        "plans": [
+            {
+                "plan_id": "plan2",
+                "name": [
+                    {
+                        "text": "One-Way",
+                        "language": "en"
+                    }
+                ],
+                "currency": "USD",
+                "price": 2.0,
+                "is_taxable": false,
+                "description": [
+                    {
+                        "text": "First half-hour: $2, second half-hour: $3, beyond one hour: $0.10/min",
+                        "language": "en"
+                    }
+                ],
+                "per_min_pricing": [
+                    {
+                        "start": 30,
+                        "end": 60,
+                        "rate": 3.0,
+                        "interval": 0
+                    },
+                    {
+                        "start": 60,
+                        "rate": 0.1,
+                        "interval": 1
+                    }
+                ]
+            }
+        ]
+    }
+}
