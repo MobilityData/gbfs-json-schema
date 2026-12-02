@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>org.mobilitydata</groupId>
     <artifactId>gbfs-java-model</artifactId>
-    <version>2.1.0</version>
+    <version>3.0.0</version>
 
     <name>gbfs-java-model</name>
 
@@ -263,7 +263,7 @@
                         </configuration>
                     </execution>
                     <execution>
-                        <id>generate-v3.1-RC3-sources</id>
+                        <id>generate-v3.1-sources</id>
                         <goals>
                             <goal>generate</goal>
                         </goals>
@@ -276,8 +276,8 @@
                             <serializable>true</serializable>
                             <initializeCollections>false</initializeCollections>
                             <generateBuilders>true</generateBuilders>
-                            <sourceDirectory>${basedir}/resources/v3.1-RC3</sourceDirectory>
-                            <targetPackage>org.mobilitydata.gbfs.v3_1_RC3</targetPackage>
+                            <sourceDirectory>${basedir}/resources/v3.1</sourceDirectory>
+                            <targetPackage>org.mobilitydata.gbfs.v3_1</targetPackage>
                             <customRuleFactory>org.mobilitydata.gbfs.GeofencingRuleFactory</customRuleFactory>
                         </configuration>
                     </execution>

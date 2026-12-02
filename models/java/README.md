@@ -13,6 +13,15 @@ annotations that Jackson 2 silently ignores.
 
 Upgrading from 1.x? See the [migration guide](MIGRATING_TO_2.md).
 
+Upgrading from 2.x? The `org.mobilitydata.gbfs.v3_1_RC3.*` packages are replaced by `org.mobilitydata.gbfs.v3_1.*` (GBFS v3.1).
+Fields that were in v3.1-RC3 but not in the final v3.1 are removed: `min_age`, `city`, `fare_capping`,
+`reservation_price_per_min`, `reservation_price_flat_rate`, and the manifest `area` and `country_code`.
+In `vehicle_availability`, `vehicle_equipment` is now a `List<VehicleEquipment>` enum instead of `List<String>`, so an
+unknown value fails to parse unless `tools.jackson.databind.cfg.EnumFeature.READ_UNKNOWN_ENUM_VALUES_AS_NULL` is
+enabled, in which case it becomes a `null` entry in the list. The `vehicle_availability` classes (`GBFSVehicleAvailability`,
+`GBFSData`, `GBFSVehicle`, `GBFSAvailability`) also keep unknown fields in `additionalProperties` instead of silently
+dropping them (or failing, if `FAIL_ON_UNKNOWN_PROPERTIES` is enabled).
+
 In order to avoid naming conflicts in generated classes, each feed gets its own package, and all
 classes are prefixed with "GBFS".
 
@@ -50,7 +59,7 @@ dependencies section:
 <dependency>
   <groupId>org.mobilitydata</groupId>
   <artifactId>gbfs-java-model</artifactId>
-  <version>2.1.0</version>
+  <version>3.0.0</version>
 </dependency>
 ```
 
@@ -58,7 +67,7 @@ For [Gradle](https://www.gradle.org/), add the following to your `build.gradle`
 dependecies section:
 
 ```
-implementation group: 'org.mobilitydata', name: 'gbfs-java-model', version: '2.1.0'
+implementation group: 'org.mobilitydata', name: 'gbfs-java-model', version: '3.0.0'
 ```
 
 Make sure the Maven central repository is referenced by your project.
@@ -83,7 +92,7 @@ objectMapper.writeValue(outputStream, vehicleStatus);
 ### Dates
 
 Timestamps follow the GBFS spec for each version. In v2.x they are integers (POSIX time). In v3.x
-(v3.0 and v3.1-RC3) they are RFC 3339 date-time strings, which are mapped to `java.util.Date`. These are written as UTC
+(v3.0 and v3.1) they are RFC 3339 date-time strings, which are mapped to `java.util.Date`. These are written as UTC
 (e.g. `2023-07-17T13:34:13Z`), independent of the `ObjectMapper` configuration, and any RFC 3339
 date-time (with `Z` or a numeric offset) is accepted when reading. Other values, including epoch
 numbers, are rejected.
