@@ -378,7 +378,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -424,7 +424,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -476,7 +476,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -532,7 +532,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -584,7 +584,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -660,7 +660,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -720,7 +720,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -771,7 +771,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -911,7 +911,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1031,7 +1031,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1099,7 +1099,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1207,7 +1207,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1259,7 +1259,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1339,7 +1339,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1415,7 +1415,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1467,7 +1467,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -1518,7 +1518,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1570,7 +1570,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1626,7 +1626,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1682,7 +1682,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1742,7 +1742,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1830,7 +1830,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1886,7 +1886,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -1954,7 +1954,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2006,7 +2006,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2054,7 +2054,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2154,7 +2154,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2246,7 +2246,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2306,7 +2306,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2358,7 +2358,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2410,7 +2410,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2490,7 +2490,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2542,7 +2542,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2594,7 +2594,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2646,7 +2646,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2698,7 +2698,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2758,7 +2758,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2814,7 +2814,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2866,7 +2866,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -2954,7 +2954,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3006,7 +3006,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3066,7 +3066,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3118,7 +3118,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -3177,7 +3177,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3241,7 +3241,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3293,7 +3293,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3353,7 +3353,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3413,7 +3413,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3469,7 +3469,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3521,7 +3521,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3589,7 +3589,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3673,7 +3673,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3729,7 +3729,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3817,7 +3817,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3869,7 +3869,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3929,7 +3929,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -3993,7 +3993,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4065,7 +4065,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4233,7 +4233,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4333,7 +4333,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4393,7 +4393,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -4444,7 +4444,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4504,7 +4504,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4556,7 +4556,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4612,7 +4612,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4664,7 +4664,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4732,7 +4732,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "escooter_paris"
                                 ],
                                 "ride_through_allowed": false,
@@ -4783,7 +4783,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4839,7 +4839,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4907,7 +4907,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -4959,7 +4959,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5011,7 +5011,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5087,7 +5087,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5139,7 +5139,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5191,7 +5191,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5239,7 +5239,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5291,7 +5291,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5343,7 +5343,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5419,7 +5419,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -5482,7 +5482,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5546,7 +5546,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5598,7 +5598,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5658,7 +5658,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5710,7 +5710,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5782,7 +5782,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5834,7 +5834,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5890,7 +5890,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -5942,7 +5942,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6025,7 +6025,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6077,7 +6077,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6137,7 +6137,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6205,7 +6205,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6257,7 +6257,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -6308,7 +6308,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6360,7 +6360,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6412,7 +6412,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6464,7 +6464,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6528,7 +6528,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6576,7 +6576,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6632,7 +6632,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6720,7 +6720,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -6771,7 +6771,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6863,7 +6863,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6923,7 +6923,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -6983,7 +6983,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -7042,7 +7042,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7094,7 +7094,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7186,7 +7186,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7278,7 +7278,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7330,7 +7330,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7446,7 +7446,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7618,7 +7618,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7670,7 +7670,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7758,7 +7758,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7826,7 +7826,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7878,7 +7878,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7934,7 +7934,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -7986,7 +7986,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8038,7 +8038,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8098,7 +8098,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -8149,7 +8149,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8201,7 +8201,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8253,7 +8253,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8313,7 +8313,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8365,7 +8365,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8417,7 +8417,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8469,7 +8469,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8521,7 +8521,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8573,7 +8573,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8717,7 +8717,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8769,7 +8769,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8825,7 +8825,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8905,7 +8905,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -8969,7 +8969,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9021,7 +9021,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9081,7 +9081,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9133,7 +9133,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9197,7 +9197,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9257,7 +9257,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9321,7 +9321,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9373,7 +9373,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9449,7 +9449,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9537,7 +9537,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9601,7 +9601,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9653,7 +9653,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9705,7 +9705,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9793,7 +9793,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9857,7 +9857,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -9921,7 +9921,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10001,7 +10001,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10065,7 +10065,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10169,7 +10169,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10220,7 +10220,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10340,7 +10340,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10404,7 +10404,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10456,7 +10456,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10568,7 +10568,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10704,7 +10704,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10756,7 +10756,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10808,7 +10808,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10860,7 +10860,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -10940,7 +10940,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -11007,7 +11007,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11067,7 +11067,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11119,7 +11119,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11175,7 +11175,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11227,7 +11227,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11279,7 +11279,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11327,7 +11327,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11379,7 +11379,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11435,7 +11435,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11491,7 +11491,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11587,7 +11587,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11651,7 +11651,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11703,7 +11703,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11755,7 +11755,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11827,7 +11827,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11883,7 +11883,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -11935,7 +11935,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12007,7 +12007,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12063,7 +12063,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -12114,7 +12114,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12182,7 +12182,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12234,7 +12234,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12306,7 +12306,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12358,7 +12358,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12406,7 +12406,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12458,7 +12458,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12566,7 +12566,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12626,7 +12626,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12678,7 +12678,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12730,7 +12730,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12790,7 +12790,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -12842,7 +12842,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "escooter_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -12893,7 +12893,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -12968,7 +12968,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13020,7 +13020,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13080,7 +13080,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13132,7 +13132,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13184,7 +13184,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13248,7 +13248,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13300,7 +13300,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13364,7 +13364,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13432,7 +13432,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13484,7 +13484,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13548,7 +13548,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13600,7 +13600,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13652,7 +13652,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13716,7 +13716,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13768,7 +13768,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -13823,7 +13823,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -13874,7 +13874,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13926,7 +13926,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -13986,7 +13986,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14050,7 +14050,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14102,7 +14102,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14154,7 +14154,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14242,7 +14242,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14318,7 +14318,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14370,7 +14370,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14482,7 +14482,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14554,7 +14554,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14610,7 +14610,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14658,7 +14658,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -14717,7 +14717,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14769,7 +14769,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14829,7 +14829,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14881,7 +14881,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -14933,7 +14933,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -15017,7 +15017,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -15093,7 +15093,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -15716,7 +15716,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -15726,7 +15726,7 @@
                                 "maximum_speed_kph": 2
                             },
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -15789,7 +15789,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -15841,7 +15841,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -15897,7 +15897,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -15965,7 +15965,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16089,7 +16089,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16209,7 +16209,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16261,7 +16261,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16333,7 +16333,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16405,7 +16405,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16457,7 +16457,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16509,7 +16509,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16561,7 +16561,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16629,7 +16629,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -16680,7 +16680,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16736,7 +16736,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16788,7 +16788,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16840,7 +16840,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -16908,7 +16908,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17012,7 +17012,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17076,7 +17076,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17152,7 +17152,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris"
                                 ],
                                 "ride_through_allowed": true,
@@ -17211,7 +17211,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17303,7 +17303,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17355,7 +17355,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17415,7 +17415,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17467,7 +17467,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17523,7 +17523,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17647,7 +17647,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17699,7 +17699,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17751,7 +17751,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17839,7 +17839,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17891,7 +17891,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17947,7 +17947,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -17999,7 +17999,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -18059,7 +18059,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -18111,7 +18111,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -18223,7 +18223,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -18275,7 +18275,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -18339,7 +18339,7 @@
                         ],
                         "rules": [
                             {
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ],
@@ -19140,7 +19140,7 @@
                                 "ride_start_allowed": false,
                                 "ride_end_allowed": false,
                                 "ride_through_allowed": true,
-                                "vehicle_type_id": [
+                                "vehicle_type_ids": [
                                     "ebicycle_paris",
                                     "escooter_paris"
                                 ]
@@ -19152,7 +19152,7 @@
         },
         "global_rules": [
             {
-                "vehicle_type_id": [
+                "vehicle_type_ids": [
                     "ebicycle_paris",
                     "escooter_paris"
                 ],

@@ -146,9 +146,9 @@
             ]
           },
           "capacity": 10,
-          "vehicle_type_area_capacity": [
+          "vehicle_types_capacity": [
             {
-              "vehicle_type_id": "escooter_paris",
+              "vehicle_type_ids": ["escooter_paris"],
               "count": 10
             }
           ]
@@ -585,9 +585,9 @@
             ]
           },
           "capacity": 10,
-          "vehicle_type_area_capacity": [
+          "vehicle_types_capacity": [
             {
-              "vehicle_type_id": "escooter_paris",
+              "vehicle_type_ids": ["escooter_paris"],
               "count": 10
             }
           ]
@@ -676,9 +676,9 @@
             ]
           },
           "capacity": 10,
-          "vehicle_type_area_capacity": [
+          "vehicle_types_capacity": [
             {
-              "vehicle_type_id": "escooter_paris",
+              "vehicle_type_ids": ["escooter_paris"],
               "count": 10
             }
           ]
@@ -1115,9 +1115,9 @@
             ]
           },
           "capacity": 10,
-          "vehicle_type_area_capacity": [
+          "vehicle_types_capacity": [
             {
-              "vehicle_type_id": "escooter_paris",
+              "vehicle_type_ids": ["escooter_paris"],
               "count": 10
             }
           ]

@@ -46,17 +46,17 @@ module org.mobilitydata.gbfs {
     exports org.mobilitydata.gbfs.v3_0.vehicle_status;
     exports org.mobilitydata.gbfs.v3_0.vehicle_types;
 
-    exports org.mobilitydata.gbfs.v3_1_RC3.gbfs;
-    exports org.mobilitydata.gbfs.v3_1_RC3.gbfs_versions;
-    exports org.mobilitydata.gbfs.v3_1_RC3.geofencing_zones;
-    exports org.mobilitydata.gbfs.v3_1_RC3.manifest;
-    exports org.mobilitydata.gbfs.v3_1_RC3.station_information;
-    exports org.mobilitydata.gbfs.v3_1_RC3.station_status;
-    exports org.mobilitydata.gbfs.v3_1_RC3.system_alerts;
-    exports org.mobilitydata.gbfs.v3_1_RC3.system_information;
-    exports org.mobilitydata.gbfs.v3_1_RC3.system_pricing_plans;
-    exports org.mobilitydata.gbfs.v3_1_RC3.system_regions;
-    exports org.mobilitydata.gbfs.v3_1_RC3.vehicle_availability;
-    exports org.mobilitydata.gbfs.v3_1_RC3.vehicle_status;
-    exports org.mobilitydata.gbfs.v3_1_RC3.vehicle_types;
+    exports org.mobilitydata.gbfs.v3_1.gbfs;
+    exports org.mobilitydata.gbfs.v3_1.gbfs_versions;
+    exports org.mobilitydata.gbfs.v3_1.geofencing_zones;
+    exports org.mobilitydata.gbfs.v3_1.manifest;
+    exports org.mobilitydata.gbfs.v3_1.station_information;
+    exports org.mobilitydata.gbfs.v3_1.station_status;
+    exports org.mobilitydata.gbfs.v3_1.system_alerts;
+    exports org.mobilitydata.gbfs.v3_1.system_information;
+    exports org.mobilitydata.gbfs.v3_1.system_pricing_plans;
+    exports org.mobilitydata.gbfs.v3_1.system_regions;
+    exports org.mobilitydata.gbfs.v3_1.vehicle_availability;
+    exports org.mobilitydata.gbfs.v3_1.vehicle_status;
+    exports org.mobilitydata.gbfs.v3_1.vehicle_types;
 }
