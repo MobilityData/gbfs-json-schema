@@ -16,7 +16,12 @@ npm install gbfs-typescript-types --save-dev
 ## Versions
 - v2.3
 - v3.0
-- v3.1-RC3
+- v3.1
+
+Upgrading from 1.x? The `v3.1-RC3` types are replaced by `v3.1`:
+- Import from `gbfs-typescript-types/v3.1` instead of `gbfs-typescript-types/v3.1-RC3`, and use the root alias `v31` instead of `v31rc`.
+- Fields that were in v3.1-RC3 but not in the final v3.1 are removed: `min_age`, `city`, `fare_capping`, `reservation_price_per_min`, `reservation_price_flat_rate`, and the manifest `area` and `country_code`.
+- `vehicle_availability` `vehicle_equipment` is now a union of the GBFS values (`child_seat_a`, `child_seat_b`, `child_seat_c`, `winter_tires`, `snow_chains`) instead of `string`.
 
 ## Example Code
 ```typescript
