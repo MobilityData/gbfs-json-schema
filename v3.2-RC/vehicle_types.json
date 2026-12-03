@@ -212,11 +212,6 @@
                 "type": "string",
                 "enum": ["free_floating", "roundtrip_station", "any_station", "hybrid"]
               },
-              "min_age": {
-                "description": "Minimum age required to use this vehicle. Added in v3.1-RC3.",
-                "type": "integer",
-                "minimum": 0
-              },
               "vehicle_assets": {
                 "description": "An object where each key defines one of the items listed below added in v2.3-RC.",
                 "type": "object",
