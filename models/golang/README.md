@@ -8,13 +8,15 @@ To use the `gbfs-language-bindings` structs in your own project, you need to
 first install this library with: 
 
 ```
-go get github.com/MobilityData/gbfs-json-schema/models/golang 
+go get github.com/MobilityData/gbfs-json-schema/models/golang/v2
 ```
 
 ## Versions
 Currently only versions 3.0 and 3.1 of GBFS are supported
 
-Moving from v3.1-RC3 to v3.1? The `models/golang/v3.1-RC3/...` packages are removed. Import `models/golang/v3.1/...` instead. Fields that were in v3.1-RC3 but not in the final v3.1 are removed: `min_age`, `city`, `fare_capping`, `reservation_price_per_min`, `reservation_price_flat_rate`, and the manifest `area` and `country_code`. In `vehicle_availability`, `vehicle_equipment` is now `[]VehicleEquipment` instead of `[]string`.
+Upgrading from v1? The module path is now `github.com/MobilityData/gbfs-json-schema/models/golang/v2`, so imports change from `models/golang/v3.x/...` to `models/golang/v2/v3.x/...`.
+
+Moving from v3.1-RC3 to v3.1? The `models/golang/v3.1-RC3/...` packages are removed in v2. Import `models/golang/v2/v3.1/...` instead. Fields that were in v3.1-RC3 but not in the final v3.1 are removed: `min_age`, `city`, `fare_capping`, `reservation_price_per_min`, `reservation_price_flat_rate`, and the manifest `area` and `country_code`. In `vehicle_availability`, `vehicle_equipment` is now `[]VehicleEquipment` instead of `[]string`.
 
 ## Example Code
 Using the pre-build unmarshaller
@@ -22,7 +24,7 @@ Using the pre-build unmarshaller
 import(
     "net/http"
     "io"
-    v30systemInformation "github.com/MobilityData/gbfs-json-schema/models/golang/v3.0/system_information"
+    v30systemInformation "github.com/MobilityData/gbfs-json-schema/models/golang/v2/v3.0/system_information"
 )
 const url = "https://berlin.example.tier-services.io/tier_paris/gbfs/3.0/system-information";
 resp, err := http.Get(url)
@@ -41,7 +43,7 @@ import(
     "net/http"
     "encoding/json"
     "io"
-    v30systemInformation "github.com/MobilityData/gbfs-json-schema/models/golang/v3.0/system_information"
+    v30systemInformation "github.com/MobilityData/gbfs-json-schema/models/golang/v2/v3.0/system_information"
 )
 const url = "https://berlin.example.tier-services.io/tier_paris/gbfs/3.0/system-information";
 resp, errHttp := http.Get(url)
@@ -80,4 +82,4 @@ To add a version (`X.Y` or `X.Y-RCn`), or to pick up a schema fix:
 
 To remove a version, delete `vX.Y/` and its test.
 
-After merging, create a `models/golang/vA.B.C` tag if a new Go module version is needed.
+After merging, create a `models/golang/vA.B.C` tag if a new Go module version is needed. A new major version also changes the `/vN` suffix of the module path in `go.mod` and in every import.
