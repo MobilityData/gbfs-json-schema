@@ -4,7 +4,7 @@ How to publish schema changes in this repository: a new GBFS version, a new or u
 
 Conventions used below: `X.Y` is the new version, `X.Y-RCn` a release candidate, and `X.W` the previous version. For a release candidate, use `X.Y-RCn` wherever `X.Y` appears (folder names, `version` const), except in `$id` (see below).
 
-The spec lives in [MobilityData/gbfs](https://github.com/MobilityData/gbfs). Each GBFS version is a tag there (for example `v3.0`, `v3.1-RC3`).
+The spec lives in [MobilityData/gbfs](https://github.com/MobilityData/gbfs). Each GBFS version is a tag there (for example `v3.0`, `v3.1`).
 
 ## New GBFS version or release candidate
 
