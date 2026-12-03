@@ -27,7 +27,8 @@
                         "rate": 0.28,
                         "interval": 1
                     }
-                ]
+                ],
+                "reservation_price_per_min": 0.15
             },
             {
                 "plan_id": "e1df7c5c-3232-422f-bf38-94cabb55fb99",
@@ -53,7 +54,12 @@
                         "interval": 1
                     }
                 ],
-                "max_rental_duration": 120
+                "max_rental_duration": 120,
+                "reservation_price_flat_rate": 1.0,
+                "fare_capping": {
+                    "duration": 1440,
+                    "price": 20.0
+                }
             }
         ]
     }

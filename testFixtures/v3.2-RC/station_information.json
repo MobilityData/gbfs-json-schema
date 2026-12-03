@@ -6,6 +6,7 @@
       "stations": [
         {
           "station_id": "6efbec5a-6b8c-455b-bed2-8d66be6d6a4b",
+          "city": "Paris",
           "name": [
             {
               "language": "en",

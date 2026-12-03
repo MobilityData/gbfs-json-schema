@@ -6,6 +6,8 @@
       "vehicle_types": [
         {
           "vehicle_type_id": "ebicycle_paris",
+          "default_reserve_time": 30,
+          "min_age": 14,
           "form_factor": "bicycle",
           "propulsion_type": "electric_assist",
           "max_range_meters": 90000,
