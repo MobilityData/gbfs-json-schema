@@ -4,7 +4,7 @@ info:
     title: 'GBFS'
     version: '3.2-RC'
     description: |-
-      OpenAPI specification for [General Bikeshare Feed Specification  (GBFS)](https://github.com/MobilityData/gbfs/blob/master/gbfs.md) feeds, managed by MobilityData.
+      OpenAPI specification for [General Bikeshare Feed Specification  (GBFS)](https://github.com/MobilityData/gbfs/blob/v3.2-RC/gbfs.md) feeds, managed by MobilityData.
 tags:
     -   name: gbfs
         externalDocs:
