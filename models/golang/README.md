@@ -82,4 +82,4 @@ To add a version (`X.Y` or `X.Y-RCn`), or to pick up a schema fix:
 
 To remove a version, delete `vX.Y/` and its test.
 
-Merging a change to `models/golang/` tags a new module version, bumped from the PR title (see [RELEASING.md](../../RELEASING.md#releases-and-publishing)). Any breaking PR (`!` in the title or a `BREAKING CHANGE:` footer) that changes this folder must also move the module path in `go.mod` and every import to the next `/vN` suffix.
+Merging a change to `models/golang/` tags a new module version, bumped from the PR title (see [RELEASING.md](../../RELEASING.md#releases-and-publishing)). Any breaking PR (`!` in the title) that changes this folder must also move the module path in `go.mod` and every import to the next `/vN` suffix.

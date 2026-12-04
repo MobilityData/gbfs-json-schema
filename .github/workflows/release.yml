@@ -1,7 +1,7 @@
 name: Release Schemas and Go Module
 
 # Releases each package changed since its latest tag. The bump is the highest one among the commits that changed
-# the package; on a squash merge a commit's message is the PR title and body (checked by pr_title_check.yml):
+# the package; on a squash merge the commit subject is the PR title (checked by pr_title_check.yml):
 # `type!:` or a `BREAKING CHANGE:` footer is major, `feat:` minor, anything else patch.
 on:
   push:

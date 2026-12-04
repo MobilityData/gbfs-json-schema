@@ -66,11 +66,11 @@ Applies to corrections inside an existing `vX.Y/` or `vX.Y-RCn/` folder.
 
 ## Releases and publishing
 
-PRs are squash-merged: the PR title becomes the commit subject and the PR body its message. Keep the default squash title when merging.
+PRs are squash-merged: the PR title becomes the commit subject, and the commit message is blank unless you add one when merging. Keep the default squash title.
 
 The PR title must be a [Conventional Commit](https://www.conventionalcommits.org/) (`pr_title_check.yml`), and it sets the version bump:
 
-- `type!:`, or a `BREAKING CHANGE:` line in the last paragraph of the PR body: major.
+- `type!:`: major. A `BREAKING CHANGE:` footer added to the commit message when merging also counts, but the PR check only sees the title, so prefer `!`.
 - `feat:`: minor.
 - Anything else: patch.
 

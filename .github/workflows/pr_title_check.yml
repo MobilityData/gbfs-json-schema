@@ -1,7 +1,7 @@
 name: PR Title Check
 
-# The squash-merge commit takes the PR title as its subject and the PR body as its message, and release.yml derives
-# the version bump from them.
+# The squash-merge commit takes the PR title as its subject (its message is blank unless edited when merging), and
+# release.yml derives the version bump from it.
 on:
   pull_request:
     branches:
@@ -26,11 +26,9 @@ jobs:
       - name: Check the title and the release it causes
         env:
           PR_TITLE: ${{ github.event.pull_request.title }}
-          PR_BODY: ${{ github.event.pull_request.body }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          message="$PR_TITLE"$'\n\n'"$PR_BODY"
-          bump=$(scripts/release/version.sh bump-type "$message")
+          bump=$(scripts/release/version.sh bump-type "$PR_TITLE")
           echo "Merging this PR releases a $bump version of each package it changes."
 
           changed=$(git diff --name-only "$BASE_SHA" HEAD)
