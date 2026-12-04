@@ -1,0 +1,41 @@
+name: PR Title Check
+
+# The squash-merge commit takes the PR title as its subject (its message is blank unless edited when merging), and
+# release.yml derives the version bump from it.
+on:
+  pull_request:
+    branches:
+      - master
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  conventional-title:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Test release scripts
+        run: scripts/release/version_test.sh
+
+      - name: Check the title and the release it causes
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          bump=$(scripts/release/version.sh bump-type "$PR_TITLE")
+          echo "Merging this PR releases a $bump version of each package it changes."
+
+          changed=$(git diff --name-only "$BASE_SHA" HEAD)
+          go_files=$(grep -E '^models/golang/' <<<"$changed" | grep -vE '\.md$' || true)
+          if [ -n "$go_files" ]; then
+            latest=$(scripts/release/version.sh latest models/golang/v)
+            next=$(scripts/release/version.sh bump "${latest#models/golang/v}" "$bump")
+            echo "Go module: ${latest} -> models/golang/v${next}"
+            scripts/release/version.sh check-go "$next"
+          fi

@@ -41,4 +41,11 @@ jobs:
       
             - name: Publish to npm
               run: cd ./models/typescript && npm publish
-                
+
+    tag:
+        needs: build-publish
+        permissions:
+            contents: write
+        uses: ./.github/workflows/tag_binding.yml
+        with:
+            binding: typescript
