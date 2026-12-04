@@ -27,6 +27,7 @@ If needed, this can be overriden for a specific path.
 - v2.3
 - v3.0
 - v3.1
+- v3.2-RC
 
 ## Adding or updating a GBFS version
 
