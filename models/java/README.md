@@ -22,6 +22,9 @@ enabled, in which case it becomes a `null` entry in the list. The `vehicle_avail
 `GBFSData`, `GBFSVehicle`, `GBFSAvailability`) also keep unknown fields in `additionalProperties` instead of silently
 dropping them (or failing, if `FAIL_ON_UNKNOWN_PROPERTIES` is enabled).
 
+GBFS v3.2-RC is available in the `org.mobilitydata.gbfs.v3_2_RC.*` packages (from 3.1.0), next to v3.1. The manifest
+`area` is an `org.geojson.MultiPolygon`, like `station_area` and the geofencing zone geometries.
+
 In order to avoid naming conflicts in generated classes, each feed gets its own package, and all
 classes are prefixed with "GBFS".
 
@@ -59,7 +62,7 @@ dependencies section:
 <dependency>
   <groupId>org.mobilitydata</groupId>
   <artifactId>gbfs-java-model</artifactId>
-  <version>3.0.0</version>
+  <version>3.1.0</version>
 </dependency>
 ```
 
@@ -67,7 +70,7 @@ For [Gradle](https://www.gradle.org/), add the following to your `build.gradle`
 dependecies section:
 
 ```
-implementation group: 'org.mobilitydata', name: 'gbfs-java-model', version: '3.0.0'
+implementation group: 'org.mobilitydata', name: 'gbfs-java-model', version: '3.1.0'
 ```
 
 Make sure the Maven central repository is referenced by your project.
@@ -92,7 +95,7 @@ objectMapper.writeValue(outputStream, vehicleStatus);
 ### Dates
 
 Timestamps follow the GBFS spec for each version. In v2.x they are integers (POSIX time). In v3.x
-(v3.0 and v3.1) they are RFC 3339 date-time strings, which are mapped to `java.util.Date`. These are written as UTC
+(v3.0, v3.1 and v3.2-RC) they are RFC 3339 date-time strings, which are mapped to `java.util.Date`. These are written as UTC
 (e.g. `2023-07-17T13:34:13Z`), independent of the `ObjectMapper` configuration, and any RFC 3339
 date-time (with `Z` or a numeric offset) is accepted when reading. Other values, including epoch
 numbers, are rejected.
