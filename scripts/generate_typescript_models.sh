@@ -31,8 +31,21 @@ for gbfs_version in "${gbfs_versions[@]}"; do
 
         output_file="$output_path$file_name_no_extension"
 
+        # quicktype ignores patternProperties, so convert them to a map first
+        schema_file="$folder_path$file_name"
+        temp_schema=""
+        if grep -q '"patternProperties"' "$schema_file"; then
+            temp_schema="$(mktemp -d)/$file_name"
+            node pattern_properties_to_map.js "$schema_file" > "$temp_schema"
+            schema_file="$temp_schema"
+        fi
+
         # generates model files from schema files
-        npx quicktype -s schema "$folder_path$file_name" -o "$output_file.ts" --prefer-unions --just-types
+        npx quicktype -s schema "$schema_file" -o "$output_file.ts" --prefer-unions --just-types
+
+        if [ -n "$temp_schema" ]; then
+            rm -rf "$(dirname "$temp_schema")"
+        fi
 
         # JSON cannot represent Date objects, so manually change Date to string
         # perl over sed because of compatibility issues with MacOS

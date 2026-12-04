@@ -60,6 +60,21 @@ describe("GBFS Validator v2.3", () => {
     }).not.toThrow();
   });
 
+  it("should check the feeds of each gbfs language", () => {
+    const missingFeeds = { ...gbfsJson, data: { en: {} } };
+    expect(() => {
+      Gbfs.check(missingFeeds);
+    }).toThrow();
+
+    const badFeedName = {
+      ...gbfsJson,
+      data: { en: { feeds: [{ name: "not_a_feed", url: "https://example.com" }] } },
+    };
+    expect(() => {
+      Gbfs.check(badFeedName);
+    }).toThrow();
+  });
+
   it("should check if geofencing_zones is valid", () => {
     expect(() => {
       GeofencingZones.check(geofencingZonesJson);
