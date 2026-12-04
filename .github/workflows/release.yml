@@ -1,0 +1,131 @@
+name: Release Schemas and Go Module
+
+# Releases each package changed since its latest tag. The bump is the highest one among the commits that changed
+# the package; on a squash merge a commit's message is the PR title and body (checked by pr_title_check.yml):
+# `type!:` or a `BREAKING CHANGE:` footer is major, `feat:` minor, anything else patch.
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Package to release
+        type: choice
+        options: [schema, golang]
+        required: true
+      version:
+        description: Exact version to release, X.Y.Z (no prefix)
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      packages: ${{ steps.plan.outputs.packages }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Plan releases
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          PACKAGE: ${{ inputs.package }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          if [ "$GITHUB_REF" != refs/heads/master ]; then
+            echo "::error::Releases are only made from master (this run is on $GITHUB_REF)"; exit 1
+          fi
+
+          # name|tag prefix|changed-path regex|release title
+          specs=(
+            'schema|v|^v[0-9]+\.[0-9]+(-RC[0-9]*)?/|Release'
+            'golang|models/golang/v|^models/golang/|Go module'
+          )
+          packages='[]'
+          for spec in "${specs[@]}"; do
+            IFS='|' read -r name prefix regex title <<<"$spec"
+            if [ "$EVENT" = workflow_dispatch ]; then
+              [ "$name" = "$PACKAGE" ] || continue
+              if ! [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+                echo "::error::version must be X.Y.Z, got '$VERSION'"; exit 1
+              fi
+              tag="${prefix}${VERSION}"
+            else
+              tag=$(scripts/release/version.sh plan "$prefix" "$regex" "$GITHUB_SHA")
+              [ -n "$tag" ] || continue
+            fi
+            if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
+              echo "::error::Tag $tag already exists"; exit 1
+            fi
+            version=${tag#"$prefix"}
+            previous=$(scripts/release/version.sh previous "$prefix" "$version")
+            # Only the schemas are marked Latest, and only when this is their highest version (not a backport).
+            latest=false
+            if [ "$name" = schema ] && [ "$(scripts/release/version.sh latest "$prefix")" = "$previous" ]; then
+              latest=true
+            fi
+            echo "$name: $tag (previous: ${previous:-none}, latest: $latest)"
+            packages=$(jq -c --arg name "$name" --arg tag "$tag" --arg version "$version" \
+              --arg previous "$previous" --arg title "$title" --arg latest "$latest" \
+              '. + [{name: $name, tag: $tag, version: $version, previous: $previous, title: $title, latest: $latest}]' \
+              <<<"$packages")
+          done
+          echo "packages=$packages" >> "$GITHUB_OUTPUT"
+
+  release:
+    needs: plan
+    if: needs.plan.outputs.packages != '[]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.packages) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Check the Go module path matches the major version
+        if: matrix.name == 'golang'
+        env:
+          VERSION: ${{ matrix.version }}
+        run: scripts/release/version.sh check-go "$VERSION"
+
+      - name: Create the GitHub release and tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ matrix.tag }}
+          PREVIOUS: ${{ matrix.previous }}
+          TITLE: ${{ matrix.title }}
+          LATEST: ${{ matrix.latest }}
+        run: |
+          args=(--target "$GITHUB_SHA" --title "$TITLE $TAG" --generate-notes --latest="$LATEST")
+          [ -n "$PREVIOUS" ] && args+=(--notes-start-tag "$PREVIOUS")
+          gh release create "$TAG" "${args[@]}"
+
+      - name: Make the Go version available on the Go proxy
+        if: matrix.name == 'golang'
+        continue-on-error: true
+        env:
+          VERSION: ${{ matrix.version }}
+        run: |
+          module=$(awk '/^module /{print $2}' models/golang/go.mod)
+          # The proxy escapes upper-case letters as '!' plus the lower-case letter.
+          escaped=$(echo "$module" | sed -E 's/([A-Z])/!\L\1/g')
+          curl -fsS "https://proxy.golang.org/$escaped/@v/v$VERSION.info"

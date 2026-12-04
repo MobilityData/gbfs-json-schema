@@ -66,6 +66,25 @@ Applies to corrections inside an existing `vX.Y/` or `vX.Y-RCn/` folder.
 
 ## Releases and publishing
 
-- On every push to `master` that changes a file under a root `vX.Y/` folder, `auto_release_on_json_schema_change.yml` creates a GitHub release with the next patch version (regex `^v[0-9]+\.[0-9]+/`). Changes to release candidate folders (`vX.Y-RCn/`) do not match and do not create a release; create one manually if needed.
-- Breaking changes, such as removing a schema folder, need a major release created manually.
-- Merges to `master` that change a binding publish it automatically: `models/java/**` to Maven Central, `models/typescript/**` to npm, `models/rust/**` to crates.io. The PR checks for these three fail unless the package version is bumped.
+PRs are squash-merged: the PR title becomes the commit subject and the PR body its message. Keep the default squash title when merging.
+
+The PR title must be a [Conventional Commit](https://www.conventionalcommits.org/) (`pr_title_check.yml`), and it sets the version bump:
+
+- `type!:`, or a `BREAKING CHANGE:` line in the last paragraph of the PR body: major.
+- `feat:`: minor.
+- Anything else: patch.
+
+GitHub's Revert button titles PRs `Revert "..."`; rename them to `revert: ...`.
+
+| Package | Released when merged changes touch (markdown excluded) | Version | Tag |
+|---|---|---|---|
+| Schemas | a root `vX.Y/` or `vX.Y-RCn/` folder | bump of the latest schema tag | `vX.Y.Z` |
+| Go module | `models/golang/` | bump of the latest Go tag | `models/golang/vX.Y.Z` |
+| Java (Maven Central) | `models/java/` | `gbfs-java-model/pom.xml` | `models/java/vX.Y.Z` |
+| TypeScript (npm) | `models/typescript/` | `package.json` | `models/typescript/vX.Y.Z` |
+| Rust (crates.io) | `models/rust/` | `Cargo.toml` | `models/rust/vX.Y.Z` |
+
+- `release.yml` releases the schemas and the Go module. It looks at every commit since the package's latest tag and applies the highest bump among the commits that changed it.
+- A Go major release (v2 and up) needs the module path in `go.mod`, and every import, to end in the matching `/vN`. Any breaking PR that changes `models/golang/` is a Go major release, whatever its scope; the PR check fails if `go.mod` does not match.
+- The Java, TypeScript and Rust publish workflows tag in a separate job after publishing (`tag_binding.yml`). If only that job fails, re-run it alone; re-running the publish job fails because the version is already published. Their PR checks fail unless the package version is bumped.
+- To release a different version, such as a backport, run `release.yml` manually on `master` with the package and an exact version. Only the highest schema version is marked Latest.
