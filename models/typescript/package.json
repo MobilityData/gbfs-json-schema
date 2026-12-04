@@ -1,6 +1,6 @@
 {
   "name": "gbfs-typescript-types",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Language Bindings for GBFS in Typescript.",
   "keywords": [
     "gbfs",
