@@ -1,0 +1,29 @@
+{
+    "last_updated": "2019-07-04T13:33:03.969Z",
+    "ttl": 60,
+    "version": "3.2-RC",
+    "data": {
+        "versions": [
+            {
+                "version": "2.1",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/2.1"
+            },
+            {
+                "version": "2.2",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/2.2"
+            },
+            {
+                "version": "2.3",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/2.3"
+            },
+            {
+                "version": "3.0",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.0"
+            },
+            {
+                "version": "3.2-RC",
+                "url": "https://berlin.example.tier-services.io/tier_paris/gbfs/3.2-RC"
+            }
+        ]
+    }
+}

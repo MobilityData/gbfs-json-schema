@@ -1,4 +1,4 @@
-module github.com/MobilityData/gbfs-json-schema/models/golang 
+module github.com/MobilityData/gbfs-json-schema/models/golang/v2
 
 go 1.26.3
 

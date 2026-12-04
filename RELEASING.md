@@ -2,9 +2,9 @@
 
 How to publish schema changes in this repository: a new GBFS version, a new or updated release candidate, or a fix to a released version.
 
-Conventions used below: `X.Y` is the new version, `X.Y-RCn` a release candidate, and `X.W` the previous version. For a release candidate, use `X.Y-RCn` wherever `X.Y` appears (folder names, `version` const), except in `$id` (see below).
+Conventions used below: `X.Y` is the new version, `X.Y-RCn` a release candidate, and `X.W` the previous version. For a release candidate, use `X.Y-RCn` wherever `X.Y` appears (folder names, `version` const, `$id`).
 
-The spec lives in [MobilityData/gbfs](https://github.com/MobilityData/gbfs). Each GBFS version is a tag there (for example `v3.0`, `v3.1-RC3`).
+The spec lives in [MobilityData/gbfs](https://github.com/MobilityData/gbfs). Each GBFS version is a tag there (for example `v3.0`, `v3.1`).
 
 ## New GBFS version or release candidate
 
@@ -15,9 +15,7 @@ Each step below is a separate PR, merged to `master` on its own and leaving `mas
 Schema folder:
 
 - Copy the previous version's folder: `cp -r vX.W vX.Y`.
-- In every file, update `$id`:
-  - Final version: `https://github.com/MobilityData/gbfs/blob/vX.Y/gbfs.md#<file>json` (for example `#station_informationjson`).
-  - Release candidate: `https://github.com/MobilityData/gbfs-json-schema/blob/master/vX.Y-RCn/<file>.json`.
+- In every file, update `$id` to `https://github.com/MobilityData/gbfs/blob/vX.Y/gbfs.md#<file>json` (for example `#station_informationjson`).
 - In every file, update the `version` const to `"X.Y"`.
 - In `vX.Y/gbfs_versions.json` and `vX.Y/manifest.json`, add `"X.Y"` to the `version` enum.
 - Apply the spec changes between the two GBFS tags: `https://github.com/MobilityData/gbfs/compare/vX.W...vX.Y`. Add or remove files if the spec adds or removes feeds.
