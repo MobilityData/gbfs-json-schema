@@ -37,12 +37,22 @@ public class GeofencingRuleFactory extends RuleFactory {
                 JPackage _package,
                 Schema schema
         ) {
-            if ((nodeName.equals("geometry") || nodeName.equals("station_area") || nodeName.equals("area"))
+            if ((nodeName.equals("geometry") || nodeName.equals("station_area")
+                    || (nodeName.equals("area") && isMultiPolygon(node)))
                     && node instanceof ObjectNode) {
                 ObjectNode on = (ObjectNode) node;
                 on.set("existingJavaType", new TextNode("org.geojson.MultiPolygon"));
             }
             return super.apply(nodeName, node, parent, _package, schema);
+        }
+
+        private static boolean isMultiPolygon(JsonNode node) {
+            for (JsonNode value : node.path("properties").path("type").path("enum")) {
+                if ("MultiPolygon".equals(value.asText())) {
+                    return true;
+                }
+            }
+            return false;
         }
     }
 }
