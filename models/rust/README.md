@@ -18,7 +18,7 @@ cargo add gbfs_types
 ```
 
 ## Versions
-Currently versions 2.3, 3.0, 3.1-RC2 and 3.1 of GBFS are supported
+Currently versions 2.3, 3.0, 3.1-RC2, 3.1 and 3.2-RC of GBFS are supported
 
 ## Example Code (Types)
 ```rust
