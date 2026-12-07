@@ -31,4 +31,11 @@ jobs:
               env:
                 CARGO_REGISTRY_TOKEN: ${{ env.CARGO_REGISTRY_TOKEN }}
               run: cargo publish
-                
+
+    tag:
+        needs: build-publish
+        permissions:
+            contents: write
+        uses: ./.github/workflows/tag_binding.yml
+        with:
+            binding: rust
