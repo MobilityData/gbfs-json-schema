@@ -12,7 +12,7 @@ go get github.com/MobilityData/gbfs-json-schema/models/golang/v2
 ```
 
 ## Versions
-Currently only versions 3.0 and 3.1 of GBFS are supported
+Currently versions 3.0, 3.1 and 3.2-RC of GBFS are supported
 
 Upgrading from v1? The module path is now `github.com/MobilityData/gbfs-json-schema/models/golang/v2`, so imports change from `models/golang/v3.x/...` to `models/golang/v2/v3.x/...`.
 
