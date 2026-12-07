@@ -17,6 +17,9 @@ npm install gbfs-typescript-types --save-dev
 - v2.3
 - v3.0
 - v3.1
+- v3.2-RC (import from `gbfs-typescript-types/v3.2-RC`, root alias `v32rc`)
+
+The types do not enforce schema rules such as `reservation_price_per_min` and `reservation_price_flat_rate` being mutually exclusive; validate against the JSON schema for that.
 
 Upgrading from 1.x? The `v3.1-RC3` types are replaced by `v3.1`:
 - Import from `gbfs-typescript-types/v3.1` instead of `gbfs-typescript-types/v3.1-RC3`, and use the root alias `v31` instead of `v31rc`.

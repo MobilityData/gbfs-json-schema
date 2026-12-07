@@ -1,0 +1,30 @@
+name: Tag Binding Release
+
+# Called by the binding publish workflows after a successful publish. A separate job, so a failed tag step can be
+# re-run without publishing again.
+on:
+  workflow_call:
+    inputs:
+      binding:
+        description: java, typescript or rust
+        type: string
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  tag:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Create the GitHub release and tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BINDING: ${{ inputs.binding }}
+        run: scripts/release/tag-binding.sh "$BINDING"

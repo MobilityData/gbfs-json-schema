@@ -52,4 +52,11 @@ jobs:
           MAVEN_GPG_PASSPHRASE: ${{ env.MAVEN_GPG_PASSPHRASE }}
           MAVEN_USERNAME: ${{ env.MAVEN_USERNAME }}
           MAVEN_PASSWORD: ${{ env.MAVEN_PASSWORD }}
-          
+
+  tag:
+    needs: build
+    permissions:
+      contents: write
+    uses: ./.github/workflows/tag_binding.yml
+    with:
+      binding: java
