@@ -17,7 +17,7 @@
     "version": {
       "description": "GBFS version number to which the feed conforms, according to the versioning framework (added in v1.1).",
       "type": "string",
-      "const": "3.1"
+      "pattern": "^[0-9]+\\.[0-9]+(-RC[0-9]*)?$"
     },
     "data": {
       "type": "object",
