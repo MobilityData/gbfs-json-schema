@@ -32,17 +32,7 @@
               "version": {
                 "description": "The semantic version of the feed in the form X.Y",
                 "type": "string",
-                "enum": [
-                  "1.0",
-                  "1.1",
-                  "2.0",
-                  "2.1",
-                  "2.2",
-                  "2.3",
-                  "3.0",
-                  "3.1",
-                  "3.2-RC"
-                ]
+                "pattern": "^[0-9]+\\.[0-9]+(-RC[0-9]*)?$"
               },
               "url": {
                 "description": "URL of the corresponding gbfs.json endpoint",

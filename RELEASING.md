@@ -15,15 +15,11 @@ Each step below is a separate PR, merged to `master` on its own and leaving `mas
 Schema folder:
 
 - Copy the previous version's folder: `cp -r vX.W vX.Y`.
-- In every file, update `$id` to `https://github.com/MobilityData/gbfs/blob/vX.Y/gbfs.md#<file>json` (for example `#station_informationjson`).
-- In every file, update the `version` const to `"X.Y"`.
-- In `vX.Y/gbfs_versions.json` and `vX.Y/manifest.json`, add `"X.Y"` to the `version` enum.
+- In every file, update `$id` to `https://github.com/MobilityData/gbfs-json-schema/blob/master/vX.Y/<file>.json` (for example `.../vX.Y/station_information.json`). Do not use a `#` fragment: JSON Schema 2019-09 and later forbid it in `$id`, and some validators reject it.
+- In every file except `manifest.json`, update the `version` const to `"X.Y"`. `manifest.json` accepts any version with a pattern, since one manifest is shared by all versions of a system.
+- Version lists (`gbfs_versions.json` and `manifest.json` `versions[].version`) use a pattern, not an enum, so no folder needs a new version added.
 - Apply the spec changes between the two GBFS tags: `https://github.com/MobilityData/gbfs/compare/vX.W...vX.Y`. Add or remove files if the spec adds or removes feeds.
 - For a final release, also compare against the last release candidate (`vX.Y-RCn...vX.Y`). The final can drop or rename fields that were in the RC.
-
-Older versions:
-
-- For a final release, add `"X.Y"` to the `version` enum in every older `gbfs_versions.json` and, for 3.x versions, `manifest.json`.
 
 Fixtures:
 
@@ -53,7 +49,6 @@ Applies when a final version replaces its release candidate, or a new release ca
 
 - Check that no binding still reads the old RC schema or fixture folders: search for `X.Y-RCn`, `X_Y_RCn` and `X.Y_RCn` under `models/` and `scripts/`.
 - Delete `vX.Y-RCn/`, `testFixtures/vX.Y-RCn/` and every binding test that reads them.
-- Remove the old RC from `version` enums in other folders if it was added there.
 
 Removing a root schema or fixture folder breaks any binding that still reads it, and the binding PR checks only run when `models/<lang>/**` changes, so a PR that only deletes schema folders does not catch it.
 
