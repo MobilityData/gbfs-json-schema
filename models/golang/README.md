@@ -8,11 +8,13 @@ To use the `gbfs-language-bindings` structs in your own project, you need to
 first install this library with: 
 
 ```
-go get github.com/MobilityData/gbfs-json-schema/models/golang/v2
+go get github.com/MobilityData/gbfs-json-schema/models/golang/v3
 ```
 
 ## Versions
 Currently versions 3.0, 3.1 and 3.2-RC of GBFS are supported
+
+Upgrading from v2? The module path is now `github.com/MobilityData/gbfs-json-schema/models/golang/v3`, so imports change from `models/golang/v2/v3.x/...` to `models/golang/v3/v3.x/...`. In the `manifest` and `gbfs_versions` packages, versions are `string` instead of a list of known versions: `VersionVersion`, `ManifestVersion` and their constants (`The23`, `Purple30`, `Fluffy30`, ...) are removed, `GbfsVersionsVersion` is renamed `VersionEnum`, and `manifest` `VersionElement` is renamed `Version`.
 
 Upgrading from v1? The module path is now `github.com/MobilityData/gbfs-json-schema/models/golang/v2`, so imports change from `models/golang/v3.x/...` to `models/golang/v2/v3.x/...`.
 
@@ -24,7 +26,7 @@ Using the pre-build unmarshaller
 import(
     "net/http"
     "io"
-    v30systemInformation "github.com/MobilityData/gbfs-json-schema/models/golang/v2/v3.0/system_information"
+    v30systemInformation "github.com/MobilityData/gbfs-json-schema/models/golang/v3/v3.0/system_information"
 )
 const url = "https://berlin.example.tier-services.io/tier_paris/gbfs/3.0/system-information";
 resp, err := http.Get(url)
@@ -43,7 +45,7 @@ import(
     "net/http"
     "encoding/json"
     "io"
-    v30systemInformation "github.com/MobilityData/gbfs-json-schema/models/golang/v2/v3.0/system_information"
+    v30systemInformation "github.com/MobilityData/gbfs-json-schema/models/golang/v3/v3.0/system_information"
 )
 const url = "https://berlin.example.tier-services.io/tier_paris/gbfs/3.0/system-information";
 resp, errHttp := http.Get(url)
