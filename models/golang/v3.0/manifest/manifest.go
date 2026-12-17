@@ -1,4 +1,4 @@
-// Copyright 2024 MobilityData
+// Copyright 2025 MobilityData
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-// This file was generated from JSON Schema using quicktype, do not modify it directly.
+// Code generated from JSON Schema using quicktype. DO NOT EDIT.
 // To parse and unparse this JSON data, add this code to your project and do:
 //
 //    manifest, err := UnmarshalManifest(bytes)
@@ -38,15 +38,15 @@ func (r *Manifest) Marshal() ([]byte, error) {
 // instance of this file should be published at a single stable URL, for example:
 // https://example.com/gbfs/manifest.json.
 type Manifest struct {
-	Data                                                                                        Data            `json:"data"`
-	// Last time the data in the feed was updated in RFC3339 format.                                            
-	LastUpdated                                                                                 string       `json:"last_updated"`
-	// Number of seconds before the data in the feed will be updated again (0 if the data should                
-	// always be refreshed).                                                                                    
-	TTL                                                                                         int64           `json:"ttl"`
-	// GBFS version number to which the feed conforms, according to the versioning framework                    
-	// (added in v1.1).                                                                                         
-	Version                                                                                     ManifestVersion `json:"version"`
+	Data                                                                                        Data      `json:"data"`
+	// Last time the data in the feed was updated in RFC3339 format.                                      
+	LastUpdated                                                                                 string `json:"last_updated"`
+	// Number of seconds before the data in the feed will be updated again (0 if the data should          
+	// always be refreshed).                                                                              
+	TTL                                                                                         int64     `json:"ttl"`
+	// GBFS version number to which the feed conforms, according to the versioning framework              
+	// (added in v1.1).                                                                                   
+	Version                                                                                     string    `json:"version"`
 }
 
 type Data struct {
@@ -55,35 +55,16 @@ type Data struct {
 }
 
 type Dataset struct {
-	// The system_id from system_information.json for the corresponding data set(s).                            
-	SystemID                                                                                   string           `json:"system_id"`
-	// Contains one object, as defined below, for each of the available versions of a feed. The                 
-	// array MUST be sorted by increasing MAJOR and MINOR version number.                                       
-	Versions                                                                                   []VersionElement `json:"versions"`
+	// The system_id from system_information.json for the corresponding data set(s).                     
+	SystemID                                                                                   string    `json:"system_id"`
+	// Contains one object, as defined below, for each of the available versions of a feed. The          
+	// array MUST be sorted by increasing MAJOR and MINOR version number.                                
+	Versions                                                                                   []Version `json:"versions"`
 }
 
-type VersionElement struct {
-	// URL of the corresponding gbfs.json endpoint                    
-	URL                                                string         `json:"url"`
-	// The semantic version of the feed in the form X.Y               
-	Version                                            VersionVersion `json:"version"`
+type Version struct {
+	// URL of the corresponding gbfs.json endpoint            
+	URL                                                string `json:"url"`
+	// The semantic version of the feed in the form X.Y       
+	Version                                            string `json:"version"`
 }
-
-// The semantic version of the feed in the form X.Y
-type VersionVersion string
-
-const (
-	Purple30 VersionVersion = "3.0"
-	The10    VersionVersion = "1.0"
-	The11    VersionVersion = "1.1"
-	The20    VersionVersion = "2.0"
-	The21    VersionVersion = "2.1"
-	The22    VersionVersion = "2.2"
-	The23    VersionVersion = "2.3"
-)
-
-type ManifestVersion string
-
-const (
-	Fluffy30 ManifestVersion = "3.0"
-)

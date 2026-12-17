@@ -37,15 +37,15 @@ func (r *GbfsVersions) Marshal() ([]byte, error) {
 // Lists all feed endpoints published according to version sof the GBFS documentation.
 // (added in v1.1)
 type GbfsVersions struct {
-	// Response data in the form of name:value pairs.                                                               
-	Data                                                                                        Data                `json:"data"`
-	// Last time the data in the feed was updated in RFC3339 format.                                                
-	LastUpdated                                                                                 string           `json:"last_updated"`
-	// Number of seconds before the data in the feed will be updated again (0 if the data should                    
-	// always be refreshed).                                                                                        
-	TTL                                                                                         int64               `json:"ttl"`
-	// GBFS version number to which the feed conforms, according to the versioning framework.                       
-	Version                                                                                     GbfsVersionsVersion `json:"version"`
+	// Response data in the form of name:value pairs.                                                       
+	Data                                                                                        Data        `json:"data"`
+	// Last time the data in the feed was updated in RFC3339 format.                                        
+	LastUpdated                                                                                 string   `json:"last_updated"`
+	// Number of seconds before the data in the feed will be updated again (0 if the data should            
+	// always be refreshed).                                                                                
+	TTL                                                                                         int64       `json:"ttl"`
+	// GBFS version number to which the feed conforms, according to the versioning framework.               
+	Version                                                                                     VersionEnum `json:"version"`
 }
 
 // Response data in the form of name:value pairs.
@@ -56,28 +56,14 @@ type Data struct {
 }
 
 type VersionElement struct {
-	// URL of the corresponding gbfs.json endpoint                    
-	URL                                                string         `json:"url"`
-	// The semantic version of the feed in the form X.Y               
-	Version                                            VersionVersion `json:"version"`
+	// URL of the corresponding gbfs.json endpoint            
+	URL                                                string `json:"url"`
+	// The semantic version of the feed in the form X.Y       
+	Version                                            string `json:"version"`
 }
 
-// The semantic version of the feed in the form X.Y
-type VersionVersion string
+type VersionEnum string
 
 const (
-	Purple31 VersionVersion = "3.1"
-	The10    VersionVersion = "1.0"
-	The11    VersionVersion = "1.1"
-	The20    VersionVersion = "2.0"
-	The21    VersionVersion = "2.1"
-	The22    VersionVersion = "2.2"
-	The23    VersionVersion = "2.3"
-	The30    VersionVersion = "3.0"
-)
-
-type GbfsVersionsVersion string
-
-const (
-	Fluffy31 GbfsVersionsVersion = "3.1"
+	The31 VersionEnum = "3.1"
 )
