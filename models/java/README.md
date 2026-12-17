@@ -25,6 +25,9 @@ dropping them (or failing, if `FAIL_ON_UNKNOWN_PROPERTIES` is enabled).
 GBFS v3.2-RC is available in the `org.mobilitydata.gbfs.v3_2_RC.*` packages (from 3.1.0), next to v3.1. The manifest
 `area` is an `org.geojson.MultiPolygon`, like `station_area` and the geofencing zone geometries.
 
+From 4.0.0, `GBFSVersion.getVersion()` in `gbfs_versions` (v2.2 and later) and `manifest` returns a `String` instead of an
+enum, so feeds that list a version newer than the model still parse.
+
 In order to avoid naming conflicts in generated classes, each feed gets its own package, and all
 classes are prefixed with "GBFS".
 
@@ -62,7 +65,7 @@ dependencies section:
 <dependency>
   <groupId>org.mobilitydata</groupId>
   <artifactId>gbfs-java-model</artifactId>
-  <version>3.1.0</version>
+  <version>4.0.0</version>
 </dependency>
 ```
 
@@ -70,7 +73,7 @@ For [Gradle](https://www.gradle.org/), add the following to your `build.gradle`
 dependecies section:
 
 ```
-implementation group: 'org.mobilitydata', name: 'gbfs-java-model', version: '3.1.0'
+implementation group: 'org.mobilitydata', name: 'gbfs-java-model', version: '4.0.0'
 ```
 
 Make sure the Maven central repository is referenced by your project.
